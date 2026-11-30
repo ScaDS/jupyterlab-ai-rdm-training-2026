@@ -57,3 +57,9 @@ Everything you need to repeat the exercises at home is in the [download](). You 
 
 Content: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).  
 Code: [MIT](https://opensource.org/licenses/MIT).
+
+## Acknowledgements
+
+We acknowledge the financial support by the Federal Ministry of Education and Research of Germany and by Sächsische Staatsministerium für Wissenschaft, Kultur und Tourismus in the programme Center of Excellence for AI-research „Center for Scalable Data Analytics and Artificial Intelligence Dresden/Leipzig“, project identification number: ScaDS.AI
+
+We acknowledge the [Helmholtz Blablador service](https://helmholtz.cloud/services/?serviceID=d7d5c597-a2f6-4bd1-b71e-4d6499d98570) hosted at the Helmholtz Center Jülich which we are primarily using for this training.
