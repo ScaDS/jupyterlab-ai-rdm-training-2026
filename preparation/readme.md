@@ -15,23 +15,7 @@ The AI assistant we want to use connects to a Large Language Model (LLM) through
 
 ### Registration at Helmholtz Blablador
 
-Helmholtz-Jülich provides a LLM service with such an OpenAI-compatible API called "[Blablador](https://helmholtz-blablador.fz-juelich.de/)". Blablador can be used free of charge by members of German research institutions with a Helmholtz ID - generally, the respective university login works. In order to use the API service, prior registration and the generation of an Access Token / API key are necessary.
-
-Please follow the steps on [this website](https://sdlaml.pages.jsc.fz-juelich.de/ai/guides/blablador_api_access/) as described:
-
-1. **Register at Helmholtz Gitlab (Codebase)**
-* Open the [Helmholtz Codebase](https://codebase.helmholtz.cloud/users/sign_in)
- * Log in via "Helmholtz ID" and select your university to authenticate with your university account
-2. **Create an API Key (Access Token)**
-* _ATTENTION: this API key should be treated like a personal password and should not be made available to anyone else! A password manager is a good place for it._
-* Open your [profile page](https://codebase.helmholtz.cloud/-/profile/preferences)
-* Select "Access Token" on the left side
-* Under "Personal access tokens", create a new token via "Add new token"
-* Name it best "Blablador API key"
-* Select "api" as scope
-* Copy the displayed key and save it securely (e.g. password manager) - it will not be displayed again after confirmation
-
-![img.png](helmholtz_api.png)
+Helmholtz-Jülich provides a LLM service with such an OpenAI-compatible API called "[Blablador](https://helmholtz-blablador.fz-juelich.de/)". Blablador can be used free of charge by members of German research institutions with a Helmholtz ID - generally, the respective university login works. In order to use the API service, prior registration and the generation of an Access Token / API key are necessary. Please follow the steps on [this website](https://sdlaml.pages.jsc.fz-juelich.de/ai/guides/blablador_api_access/).
 
 * With a valid Blablador API key, those are the working values for the variables in the file `secrets` mentioned above:
   * `ENDPOINT_URL`: https://api.blablador.fz-juelich.de/v1/
