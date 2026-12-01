@@ -17,11 +17,11 @@ The AI assistant we want to use connects to a Large Language Model (LLM) through
 
 Helmholtz-Jülich provides a LLM service with such an OpenAI-compatible API called "[Blablador](https://helmholtz-blablador.fz-juelich.de/)". Blablador can be used free of charge by members of German research institutions with a Helmholtz ID - generally, the respective university login works. In order to use the API service, prior registration and the generation of an Access Token / API key are necessary. Please follow the steps on [this website](https://sdlaml.pages.jsc.fz-juelich.de/ai/guides/blablador_api_access/).
 
-* With a valid Blablador API key, those are the working values for the variables in the file `secrets` mentioned above:
-  * `ENDPOINT_URL`: https://api.blablador.fz-juelich.de/v1/
-  * `OPENAI_API_KEY`: _your-blablador-access-token_
-  * `LLM_MODEL`: alias-fast
-  * `LLM_MODEL_CODER`: alias-code
+With a valid Blablador API key, those are the working values for the variables in the file `secrets` mentioned above:
+* `ENDPOINT_URL`: https://api.blablador.fz-juelich.de/v1/
+* `OPENAI_API_KEY`: _your-blablador-access-token_
+* `LLM_MODEL`: alias-fast
+* `LLM_MODEL_CODER`: alias-code
 
 ## Optional: Zenodo Sandbox token
 
