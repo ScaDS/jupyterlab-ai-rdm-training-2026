@@ -1,6 +1,6 @@
 # Preparation
 
-> **Make sure to complete these steps several days before the training session.  
+> **Read everything first! Then make sure to complete these steps several days before the training session.  
 > If you run into problems, contact the trainer via [email](mailto:matthias.taeschner@uni-leipzig.de?subject=JupyterLab%20AI%20Training%20Preparation).**
 
 ## 1. Access to an LLM endpoint
